@@ -1,0 +1,29 @@
+--------------------------------------------------------------------------------
+Vitis Model Composer 5236124 2024.2 Thu Nov 07 16:14:12 MST 2024 
+--------------------------------------------------------------------------------
+Model Composer: C:/Xilinx/Model_Composer/2024.2
+Vivado: C:--------------------------------------------------------------------------------
+Generating code for StcFComplete
+
+Warning:
+ code:     
+ severity: L1
+ open_fcn:   
+ summary:  Externally connected blocks are defined as blocks that directly drive native Simulink blocks without going through a gateway. An example is the output port of a Model Composer block connected to the input port of a Simulink Scope. Modify the design by inserting Gateway Out blocks with 'Translate into output port' turned off. Also, Model Composer blocks with ports that have Signal Logging turned on are classified as Externally connected blocks. For more details look into <a href= "matlab:web('file://C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/SysgenFeatureReport.htm')">SysgenFeatureReport.htm</a>.
+<a href="matlab:xlignoremodelforwarning('stcf')">Disable</a> feature warnings for this model.
+
+ details:  Externally connected blocks are defined as blocks that directly drive native Simulink blocks without going through a gateway. An example is the output port of a Model Composer block connected to the input port of a Simulink Scope. Modify the design by inserting Gateway Out blocks with 'Translate into output port' turned off. Also, Model Composer blocks with ports that have Signal Logging turned on are classified as Externally connected blocks. For more details look into <a href= "matlab:web('file://C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/SysgenFeatureReport.htm')">SysgenFeatureReport.htm</a>.
+<a href="matlab:xlignoremodelforwarning('stcf')">Disable</a> feature warnings for this model.
+
+
+Warning:
+ code:     
+ severity: L1
+ open_fcn:   
+ summary:  Externally connected blocks are defined as blocks that directly drive native Simulink blocks without going through a gateway. An example is the output port of a Model Composer block connected to the input port of a Simulink Scope. Modify the design by inserting Gateway Out blocks with 'Translate into output port' turned off. Also, Model Composer blocks with ports that have Signal Logging turned on are classified as Externally connected blocks. For more details look into <a href= "matlab:web('file://C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/SysgenFeatureReport.htm')">SysgenFeatureReport.htm</a>.
+<a href="matlab:xlignoremodelforwarning('stcf')">Disable</a> feature warnings for this model.
+
+ details:  Externally connected blocks are defined as blocks that directly drive native Simulink blocks without going through a gateway. An example is the output port of a Model Composer block connected to the input port of a Simulink Scope. Modify the design by inserting Gateway Out blocks with 'Translate into output port' turned off. Also, Model Composer blocks with ports that have Signal Logging turned on are classified as Externally connected blocks. For more details look into <a href= "matlab:web('file://C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/SysgenFeatureReport.htm')">SysgenFeatureReport.htm</a>.
+<a href="matlab:xlignoremodelforwarning('stcf')">Disable</a> feature warnings for this model.
+
+

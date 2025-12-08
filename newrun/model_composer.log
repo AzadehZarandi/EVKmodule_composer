@@ -1,0 +1,30 @@
+--------------------------------------------------------------------------------
+Vitis Model Composer 5236124 2024.2 Thu Nov 07 16:14:12 MST 2024 
+--------------------------------------------------------------------------------
+Model Composer: C:/Xilinx/Model_Composer/2024.2
+Vivado: C:--------------------------------------------------------------------------------
+Generating code for evk12
+
+--------------------------------------------------------------------------------
+Summary of Errors:
+Error 0001: ERROR: An error occurred when creating the Vivado project...
+     Block: Unspecified
+--------------------------------------------------------------------------------
+
+Error 0001:
+
+Reported by:
+  Unspecified
+
+Details:
+ERROR: An error occurred when creating the Vivado project.
+ERROR: [Common 17-53] User Exception: No open design. Please open
+an elaborated, synthesized or implemented design before executing
+this command.
+
+INFO: [Common 17-206] Exiting Vivado at Fri Nov  7 12:45:34 2025...
+... 
+
+For more information please refer to 'C:/Users/3058114/Documents/modulecomposerexample/newrun/ip/evk12/src/vivado.log'
+
+--------------------------------------------------------------------------------

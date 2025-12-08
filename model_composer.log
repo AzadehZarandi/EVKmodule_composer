@@ -1,0 +1,15 @@
+--------------------------------------------------------------------------------
+Vitis Model Composer 5236124 2024.2 Thu Nov 07 16:14:12 MST 2024 
+--------------------------------------------------------------------------------
+Model Composer: C:/Xilinx/Model_Composer/2024.2
+Vivado: C:--------------------------------------------------------------------------------
+Generating code for evk12
+
+Warning:
+ code:     
+ severity: L2
+ open_fcn:   
+ summary:  Testbench generation is not supported with AXI Lite Interface Synthesis.
+ details:  Testbench generation is not supported with AXI Lite Interface Synthesis. The testbench file will not be created.
+
+

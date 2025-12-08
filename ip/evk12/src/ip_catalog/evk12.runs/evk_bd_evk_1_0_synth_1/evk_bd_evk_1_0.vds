@@ -1,0 +1,295 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov  7 11:07:09 2025
+# Process ID         : 34468
+# Current directory  : C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1
+# Command line       : vivado.exe -log evk_bd_evk_1_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source evk_bd_evk_1_0.tcl
+# Log file           : C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1/evk_bd_evk_1_0.vds
+# Journal file       : C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1\vivado.jou
+# Running On         : ecs166721
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33995 MB
+# Swap memory        : 16106 MB
+# Total Virtual      : 50101 MB
+# Available Virtual  : 8216 MB
+#-----------------------------------------------------------
+source evk_bd_evk_1_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip'.
+WARNING: [IP_Flow 19-3656] If you move the project, the path for repository 'c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1'.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: evk_bd_evk_1_0
+Command: synth_design -top evk_bd_evk_1_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 7432
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1103.383 ; gain = 469.238
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-1958] event expressions must result in a singular type [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_axi_lite_interface_verilog.v:241]
+INFO: [Synth 8-6157] synthesizing module 'evk_bd_evk_1_0' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/synth/evk_bd_evk_1_0.v:53]
+INFO: [Synth 8-638] synthesizing module 'evk12' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12.vhd:83]
+INFO: [Synth 8-638] synthesizing module 'evk12_axi_lite_interface' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_entity_declarations.vhd:639]
+INFO: [Synth 8-3491] module 'evk12_axi_lite_interface_verilog' declared at 'c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_axi_lite_interface_verilog.v:39' bound to instance 'inst' of component 'evk12_axi_lite_interface_verilog' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_entity_declarations.vhd:666]
+INFO: [Synth 8-6157] synthesizing module 'evk12_axi_lite_interface_verilog' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_axi_lite_interface_verilog.v:39]
+INFO: [Synth 8-6155] done synthesizing module 'evk12_axi_lite_interface_verilog' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_axi_lite_interface_verilog.v:39]
+INFO: [Synth 8-256] done synthesizing module 'evk12_axi_lite_interface' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_entity_declarations.vhd:639]
+INFO: [Synth 8-638] synthesizing module 'evk12_default_clock_driver' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12.vhd:39]
+INFO: [Synth 8-638] synthesizing module 'xlclockdriver' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/xlclockdriver_rd.vhd:59]
+	Parameter width bound to: 1 - type: integer 
+	Parameter init_index bound to: 0 - type: integer 
+	Parameter init_value bound to: 4'b0000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/synth_reg_w_init.vhd:31' bound to instance 'clr_reg' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/xlclockdriver_rd.vhd:236]
+INFO: [Synth 8-638] synthesizing module 'xil_defaultlib_synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 1 - type: integer 
+	Parameter init_index bound to: 0 - type: integer 
+	Parameter init_value bound to: 4'b0000 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'xil_defaultlib_single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'xil_defaultlib_single_reg_w_init' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'xil_defaultlib_synth_reg_w_init' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'xlclockdriver' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/xlclockdriver_rd.vhd:59]
+INFO: [Synth 8-256] done synthesizing module 'evk12_default_clock_driver' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12.vhd:39]
+INFO: [Synth 8-638] synthesizing module 'evk12_struct' [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'evk12_struct' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12.vhd:14]
+INFO: [Synth 8-256] done synthesizing module 'evk12' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12.vhd:83]
+INFO: [Synth 8-6155] done synthesizing module 'evk_bd_evk_1_0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/synth/evk_bd_evk_1_0.v:53]
+WARNING: [Synth 8-6014] Unused sequential element axi_awaddr_reg was removed.  [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_axi_lite_interface_verilog.v:124]
+WARNING: [Synth 8-6014] Unused sequential element axi_araddr_reg was removed.  [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/evk12_axi_lite_interface_verilog.v:202]
+WARNING: [Synth 8-6014] Unused sequential element clk_num_reg was removed.  [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ipshared/a406/hdl/xlclockdriver_rd.vhd:212]
+WARNING: [Synth 8-7129] Port tlast[0] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[15] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[14] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[13] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[12] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[11] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[10] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[9] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[8] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[7] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[6] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[5] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[4] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[3] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[2] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[1] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port tdata[0] in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk_1 in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce_1 in module evk12_struct is either unconnected or has no load
+WARNING: [Synth 8-7129] Port evk12_s_axi_awaddr in module evk12_axi_lite_interface_verilog is either unconnected or has no load
+WARNING: [Synth 8-7129] Port evk12_s_axi_araddr in module evk12_axi_lite_interface_verilog is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1237.250 ; gain = 603.105
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1237.250 ; gain = 603.105
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:08 . Memory (MB): peak = 1237.250 ; gain = 603.105
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1237.250 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/constrs/evk12.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/constrs/evk12.xdc] for cell 'inst'
+Parsing XDC File [C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1313.352 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.055 . Memory (MB): peak = 1313.516 ; gain = 0.164
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1313.516 ; gain = 679.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1313.516 ; gain = 679.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1/dont_touch.xdc, line 12).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:13 . Memory (MB): peak = 1313.516 ; gain = 679.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:14 . Memory (MB): peak = 1313.516 ; gain = 679.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 2     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 4     
+	   2 Input    8 Bit        Muxes := 8     
+	   2 Input    1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port tlast[0] in module evk12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port evk12_s_axi_awaddr in module evk12 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port evk12_s_axi_araddr in module evk12 is either unconnected or has no load
+WARNING: [Synth 8-3332] Sequential element (evk12_default_clock_driver/clockdriver/clr_reg/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp) is unused and will be removed from module evk12.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:15 . Memory (MB): peak = 1313.516 ; gain = 679.371
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 1416.352 ; gain = 782.207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 1416.500 ; gain = 782.355
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 1445.141 ; gain = 810.996
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |LUT1 |     1|
+|2     |LUT2 |     1|
+|3     |LUT3 |     3|
+|4     |LUT4 |     2|
+|5     |LUT5 |     2|
+|6     |LUT6 |     5|
+|7     |FDRE |    69|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 5 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:20 . Memory (MB): peak = 1642.293 ; gain = 931.883
+Synthesis Optimization Complete : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 1642.293 ; gain = 1008.148
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1642.293 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1643.879 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 85844d83
+INFO: [Common 17-83] Releasing license: Synthesis
+39 Infos, 32 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:26 . Memory (MB): peak = 1643.879 ; gain = 1240.426
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1643.879 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1/evk_bd_evk_1_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP evk_bd_evk_1_0, cache-ID = 9cff4a16a47aa341
+INFO: [Coretcl 2-1174] Renamed 3 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1643.879 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/3058114/Documents/modulecomposerexample/ip/evk12/src/ip_catalog/evk12.runs/evk_bd_evk_1_0_synth_1/evk_bd_evk_1_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file evk_bd_evk_1_0_utilization_synth.rpt -pb evk_bd_evk_1_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Nov  7 11:07:40 2025...

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov  7 12:41:50 2025
+# Process ID         : 47352
+# Current directory  : C:/Users/3058114/Documents/modulecomposerexample/newrun/ip/evk12/src
+# Command line       : vivado.exe -mode batch -source ProjectGeneration.tcl -notrace
+# Log file           : C:/Users/3058114/Documents/modulecomposerexample/newrun/ip/evk12/src/vivado.log
+# Journal file       : C:/Users/3058114/Documents/modulecomposerexample/newrun/ip/evk12/src\vivado.jou
+# Running On         : ecs166721
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33995 MB
+# Swap memory        : 16106 MB
+# Total Virtual      : 50101 MB
+# Available Virtual  : 8171 MB
+#-----------------------------------------------------------
+source ProjectGeneration.tcl -notrace

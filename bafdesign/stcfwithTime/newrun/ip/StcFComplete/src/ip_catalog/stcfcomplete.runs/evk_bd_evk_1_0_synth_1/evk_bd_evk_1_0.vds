@@ -1,0 +1,826 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Nov 28 14:43:53 2025
+# Process ID         : 22180
+# Current directory  : C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1
+# Command line       : vivado.exe -log evk_bd_evk_1_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source evk_bd_evk_1_0.tcl
+# Log file           : C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1/evk_bd_evk_1_0.vds
+# Journal file       : C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1\vivado.jou
+# Running On         : ecs166721
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13800H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 33995 MB
+# Swap memory        : 39459 MB
+# Total Virtual      : 73454 MB
+# Available Virtual  : 22532 MB
+#-----------------------------------------------------------
+source evk_bd_evk_1_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip'.
+WARNING: [IP_Flow 19-3656] If you move the project, the path for repository 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip' may become invalid. A better location for the repository would be in a path adjacent to the project. (Current project location is 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1'.)
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: evk_bd_evk_1_0
+Command: synth_design -top evk_bd_evk_1_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1336
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1104.215 ; gain = 468.281
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'evk_bd_evk_1_0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/synth/evk_bd_evk_1_0.vhd:69]
+INFO: [Synth 8-3491] module 'stcfcomplete' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete.vhd:775' bound to instance 'U0' of component 'stcfcomplete' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/synth/evk_bd_evk_1_0.vhd:106]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete.vhd:784]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_default_clock_driver' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete.vhd:755]
+INFO: [Synth 8-638] synthesizing module 'xlclockdriver' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/xlclockdriver_rd.vhd:59]
+	Parameter width bound to: 1 - type: integer 
+	Parameter init_index bound to: 0 - type: integer 
+	Parameter init_value bound to: 4'b0000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'clr_reg' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/xlclockdriver_rd.vhd:236]
+INFO: [Synth 8-638] synthesizing module 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 1 - type: integer 
+	Parameter init_index bound to: 0 - type: integer 
+	Parameter init_value bound to: 4'b0000 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'single_reg_w_init' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'synth_reg_w_init' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'xlclockdriver' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/xlclockdriver_rd.vhd:59]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_default_clock_driver' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete.vhd:755]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_struct' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete.vhd:16]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xladdsub' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-3491] module 'stcfcomplete_c_addsub_v12_0_i0' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i0/synth/stcfcomplete_c_addsub_v12_0_i0.vhd:59' bound to instance 'core_instance0' of component 'stcfcomplete_c_addsub_v12_0_i0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1481]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_c_addsub_v12_0_i0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i0/synth/stcfcomplete_c_addsub_v12_0_i0.vhd:69]
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_IMPLEMENTATION bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 25 - type: integer 
+	Parameter C_B_WIDTH bound to: 25 - type: integer 
+	Parameter C_OUT_WIDTH bound to: 25 - type: integer 
+	Parameter C_CE_OVERRIDES_SCLR bound to: 0 - type: integer 
+	Parameter C_A_TYPE bound to: 0 - type: integer 
+	Parameter C_B_TYPE bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_ADD_MODE bound to: 1 - type: integer 
+	Parameter C_B_CONSTANT bound to: 0 - type: integer 
+	Parameter C_B_VALUE bound to: 0000000000000000000000000 - type: string 
+	Parameter C_AINIT_VAL bound to: 0 - type: string 
+	Parameter C_SINIT_VAL bound to: 0 - type: string 
+	Parameter C_CE_OVERRIDES_BYPASS bound to: 1 - type: integer 
+	Parameter C_BYPASS_LOW bound to: 0 - type: integer 
+	Parameter C_SCLR_OVERRIDES_SSET bound to: 1 - type: integer 
+	Parameter C_HAS_C_IN bound to: 0 - type: integer 
+	Parameter C_HAS_C_OUT bound to: 0 - type: integer 
+	Parameter C_BORROW_LOW bound to: 1 - type: integer 
+	Parameter C_HAS_CE bound to: 1 - type: integer 
+	Parameter C_HAS_BYPASS bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'c_addsub_v12_0_19' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/hdl/c_addsub_v12_0_vh_rfs.vhd:7261' bound to instance 'U0' of component 'c_addsub_v12_0_19' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i0/synth/stcfcomplete_c_addsub_v12_0_i0.vhd:142]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_c_addsub_v12_0_i0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i0/synth/stcfcomplete_c_addsub_v12_0_i0.vhd:69]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xladdsub' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xladdrsr' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1220]
+INFO: [Synth 8-3491] module 'stcfcomplete_c_shift_ram_v12_0_i0' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i0/synth/stcfcomplete_c_shift_ram_v12_0_i0.vhd:59' bound to instance 'core_instance0' of component 'stcfcomplete_c_shift_ram_v12_0_i0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1252]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_c_shift_ram_v12_0_i0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i0/synth/stcfcomplete_c_shift_ram_v12_0_i0.vhd:69]
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_WIDTH bound to: 16 - type: integer 
+	Parameter C_DEPTH bound to: 8 - type: integer 
+	Parameter C_ADDR_WIDTH bound to: 3 - type: integer 
+	Parameter C_SHIFT_TYPE bound to: 1 - type: integer 
+	Parameter C_OPT_GOAL bound to: 0 - type: integer 
+	Parameter C_AINIT_VAL bound to: 0000000000000000 - type: string 
+	Parameter C_SINIT_VAL bound to: 0000000000000000 - type: string 
+	Parameter C_DEFAULT_DATA bound to: 0000000000000000 - type: string 
+	Parameter C_HAS_A bound to: 1 - type: integer 
+	Parameter C_HAS_CE bound to: 1 - type: integer 
+	Parameter C_REG_LAST_BIT bound to: 0 - type: integer 
+	Parameter C_SYNC_PRIORITY bound to: 1 - type: integer 
+	Parameter C_SYNC_ENABLE bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 0 - type: integer 
+	Parameter C_MEM_INIT_FILE bound to: stcfcomplete_c_shift_ram_v12_0_i0.mif - type: string 
+	Parameter C_ELABORATION_DIR bound to: ./ - type: string 
+	Parameter C_READ_MIF bound to: 1 - type: integer 
+	Parameter C_PARSER_TYPE bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'c_shift_ram_v12_0_18' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i1/hdl/c_shift_ram_v12_0_vh_rfs.vhd:2634' bound to instance 'U0' of component 'c_shift_ram_v12_0_18' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i0/synth/stcfcomplete_c_shift_ram_v12_0_i0.vhd:134]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_c_shift_ram_v12_0_i0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i0/synth/stcfcomplete_c_shift_ram_v12_0_i0.vhd:69]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xladdrsr' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1220]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xladdrsr__parameterized0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1220]
+INFO: [Synth 8-3491] module 'stcfcomplete_c_shift_ram_v12_0_i1' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i1/synth/stcfcomplete_c_shift_ram_v12_0_i1.vhd:59' bound to instance 'core_instance1' of component 'stcfcomplete_c_shift_ram_v12_0_i1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1263]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_c_shift_ram_v12_0_i1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i1/synth/stcfcomplete_c_shift_ram_v12_0_i1.vhd:69]
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_WIDTH bound to: 8 - type: integer 
+	Parameter C_DEPTH bound to: 8 - type: integer 
+	Parameter C_ADDR_WIDTH bound to: 3 - type: integer 
+	Parameter C_SHIFT_TYPE bound to: 1 - type: integer 
+	Parameter C_OPT_GOAL bound to: 0 - type: integer 
+	Parameter C_AINIT_VAL bound to: 00000000 - type: string 
+	Parameter C_SINIT_VAL bound to: 00000000 - type: string 
+	Parameter C_DEFAULT_DATA bound to: 00000000 - type: string 
+	Parameter C_HAS_A bound to: 1 - type: integer 
+	Parameter C_HAS_CE bound to: 1 - type: integer 
+	Parameter C_REG_LAST_BIT bound to: 0 - type: integer 
+	Parameter C_SYNC_PRIORITY bound to: 1 - type: integer 
+	Parameter C_SYNC_ENABLE bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 0 - type: integer 
+	Parameter C_MEM_INIT_FILE bound to: stcfcomplete_c_shift_ram_v12_0_i1.mif - type: string 
+	Parameter C_ELABORATION_DIR bound to: ./ - type: string 
+	Parameter C_READ_MIF bound to: 1 - type: integer 
+	Parameter C_PARSER_TYPE bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'c_shift_ram_v12_0_18' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i1/hdl/c_shift_ram_v12_0_vh_rfs.vhd:2634' bound to instance 'U0' of component 'c_shift_ram_v12_0_18' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i1/synth/stcfcomplete_c_shift_ram_v12_0_i1.vhd:134]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_c_shift_ram_v12_0_i1' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_shift_ram_v12_0_i1/synth/stcfcomplete_c_shift_ram_v12_0_i1.vhd:69]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xladdrsr__parameterized0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1220]
+INFO: [Synth 8-638] synthesizing module 'sysgen_bitbasher_0b3d0ae01e' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:53]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_bitbasher_0b3d0ae01e' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:53]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlcounter_limit' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1645]
+INFO: [Synth 8-3491] module 'stcfcomplete_c_counter_binary_v12_0_i0' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/synth/stcfcomplete_c_counter_binary_v12_0_i0.vhd:59' bound to instance 'core_instance0' of component 'stcfcomplete_c_counter_binary_v12_0_i0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1732]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_c_counter_binary_v12_0_i0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/synth/stcfcomplete_c_counter_binary_v12_0_i0.vhd:68]
+	Parameter C_IMPLEMENTATION bound to: 0 - type: integer 
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_WIDTH bound to: 3 - type: integer 
+	Parameter C_HAS_CE bound to: 1 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_RESTRICT_COUNT bound to: 0 - type: integer 
+	Parameter C_COUNT_TO bound to: 1 - type: string 
+	Parameter C_COUNT_BY bound to: 1 - type: string 
+	Parameter C_COUNT_MODE bound to: 0 - type: integer 
+	Parameter C_THRESH0_VALUE bound to: 1 - type: string 
+	Parameter C_CE_OVERRIDES_SYNC bound to: 0 - type: integer 
+	Parameter C_HAS_THRESH0 bound to: 0 - type: integer 
+	Parameter C_HAS_LOAD bound to: 0 - type: integer 
+	Parameter C_LOAD_LOW bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_FB_LATENCY bound to: 0 - type: integer 
+	Parameter C_AINIT_VAL bound to: 0 - type: string 
+	Parameter C_SINIT_VAL bound to: 0 - type: string 
+	Parameter C_SCLR_OVERRIDES_SSET bound to: 1 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'c_counter_binary_v12_0_20' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/hdl/c_counter_binary_v12_0_vh_rfs.vhd:4199' bound to instance 'U0' of component 'c_counter_binary_v12_0_20' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/synth/stcfcomplete_c_counter_binary_v12_0_i0.vhd:132]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_c_counter_binary_v12_0_i0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/synth/stcfcomplete_c_counter_binary_v12_0_i0.vhd:68]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlcounter_limit' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1645]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlslice' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlslice' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-638] synthesizing module 'sysgen_mux_38aef2ed35' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:117]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_mux_38aef2ed35' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:117]
+INFO: [Synth 8-638] synthesizing module 'sysgen_mux_17a4062a12' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:177]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_mux_17a4062a12' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:177]
+INFO: [Synth 8-638] synthesizing module 'sysgen_mux_7beb27d33d' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:237]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_mux_7beb27d33d' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:237]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlregister' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+	Parameter width bound to: 1 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 1'b0 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'synth_reg_inst' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:345]
+INFO: [Synth 8-638] synthesizing module 'synth_reg_w_init__parameterized1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 1 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 1'b0 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'single_reg_w_init__parameterized1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'single_reg_w_init__parameterized1' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'synth_reg_w_init__parameterized1' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlregister' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'sysgen_relational_c9ae6dab46' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:374]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_relational_c9ae6dab46' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:374]
+INFO: [Synth 8-638] synthesizing module 'sysgen_relational_ffa3f49e6d' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:442]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_relational_ffa3f49e6d' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:442]
+INFO: [Synth 8-638] synthesizing module 'sysgen_relational_44b0988b98' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:510]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_relational_44b0988b98' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:510]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlslice__parameterized0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlslice__parameterized0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlslice__parameterized1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlslice__parameterized1' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlslice__parameterized2' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlslice__parameterized2' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-638] synthesizing module 'sysgen_accum_77eddb92d8' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:579]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_accum_77eddb92d8' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:579]
+INFO: [Synth 8-638] synthesizing module 'sysgen_relational_4aa9732d1f' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:643]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_relational_4aa9732d1f' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:643]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xladdsub__parameterized0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-3491] module 'stcfcomplete_c_addsub_v12_0_i2' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i2/synth/stcfcomplete_c_addsub_v12_0_i2.vhd:59' bound to instance 'core_instance2' of component 'stcfcomplete_c_addsub_v12_0_i2' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1503]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_c_addsub_v12_0_i2' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i2/synth/stcfcomplete_c_addsub_v12_0_i2.vhd:69]
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_IMPLEMENTATION bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 18 - type: integer 
+	Parameter C_B_WIDTH bound to: 18 - type: integer 
+	Parameter C_OUT_WIDTH bound to: 18 - type: integer 
+	Parameter C_CE_OVERRIDES_SCLR bound to: 0 - type: integer 
+	Parameter C_A_TYPE bound to: 0 - type: integer 
+	Parameter C_B_TYPE bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_ADD_MODE bound to: 0 - type: integer 
+	Parameter C_B_CONSTANT bound to: 0 - type: integer 
+	Parameter C_B_VALUE bound to: 000000000000000000 - type: string 
+	Parameter C_AINIT_VAL bound to: 0 - type: string 
+	Parameter C_SINIT_VAL bound to: 0 - type: string 
+	Parameter C_CE_OVERRIDES_BYPASS bound to: 1 - type: integer 
+	Parameter C_BYPASS_LOW bound to: 0 - type: integer 
+	Parameter C_SCLR_OVERRIDES_SSET bound to: 1 - type: integer 
+	Parameter C_HAS_C_IN bound to: 0 - type: integer 
+	Parameter C_HAS_C_OUT bound to: 0 - type: integer 
+	Parameter C_BORROW_LOW bound to: 1 - type: integer 
+	Parameter C_HAS_CE bound to: 1 - type: integer 
+	Parameter C_HAS_BYPASS bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'c_addsub_v12_0_19' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/hdl/c_addsub_v12_0_vh_rfs.vhd:7261' bound to instance 'U0' of component 'c_addsub_v12_0_19' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i2/synth/stcfcomplete_c_addsub_v12_0_i2.vhd:142]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_c_addsub_v12_0_i2' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i2/synth/stcfcomplete_c_addsub_v12_0_i2.vhd:69]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xladdsub__parameterized0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlregister__parameterized0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+	Parameter width bound to: 16 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 16'b0000000000000000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'synth_reg_inst' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:345]
+INFO: [Synth 8-638] synthesizing module 'synth_reg_w_init__parameterized3' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 16 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 16'b0000000000000000 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'single_reg_w_init__parameterized3' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'single_reg_w_init__parameterized3' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'synth_reg_w_init__parameterized3' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlregister__parameterized0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlslice__parameterized3' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlslice__parameterized3' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-638] synthesizing module 'sysgen_logical_7bdada8b87' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:710]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_logical_7bdada8b87' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:710]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlregister__parameterized1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+	Parameter width bound to: 18 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 18'b000000000000000000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'synth_reg_inst' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:345]
+INFO: [Synth 8-638] synthesizing module 'synth_reg_w_init__parameterized5' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 18 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 18'b000000000000000000 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'single_reg_w_init__parameterized5' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'single_reg_w_init__parameterized5' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'synth_reg_w_init__parameterized5' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlregister__parameterized1' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_31cd359ce6' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:758]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_31cd359ce6' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:758]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_22dc2a4352' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:777]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_22dc2a4352' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:777]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_be3e6b6598' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:796]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_be3e6b6598' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:796]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xladdsub__parameterized1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-3491] module 'stcfcomplete_c_addsub_v12_0_i3' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i3/synth/stcfcomplete_c_addsub_v12_0_i3.vhd:59' bound to instance 'core_instance3' of component 'stcfcomplete_c_addsub_v12_0_i3' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1514]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_c_addsub_v12_0_i3' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i3/synth/stcfcomplete_c_addsub_v12_0_i3.vhd:69]
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_IMPLEMENTATION bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 17 - type: integer 
+	Parameter C_B_WIDTH bound to: 17 - type: integer 
+	Parameter C_OUT_WIDTH bound to: 17 - type: integer 
+	Parameter C_CE_OVERRIDES_SCLR bound to: 0 - type: integer 
+	Parameter C_A_TYPE bound to: 0 - type: integer 
+	Parameter C_B_TYPE bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_ADD_MODE bound to: 1 - type: integer 
+	Parameter C_B_CONSTANT bound to: 0 - type: integer 
+	Parameter C_B_VALUE bound to: 00000000000000000 - type: string 
+	Parameter C_AINIT_VAL bound to: 0 - type: string 
+	Parameter C_SINIT_VAL bound to: 0 - type: string 
+	Parameter C_CE_OVERRIDES_BYPASS bound to: 1 - type: integer 
+	Parameter C_BYPASS_LOW bound to: 0 - type: integer 
+	Parameter C_SCLR_OVERRIDES_SSET bound to: 1 - type: integer 
+	Parameter C_HAS_C_IN bound to: 0 - type: integer 
+	Parameter C_HAS_C_OUT bound to: 0 - type: integer 
+	Parameter C_BORROW_LOW bound to: 1 - type: integer 
+	Parameter C_HAS_CE bound to: 1 - type: integer 
+	Parameter C_HAS_BYPASS bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'c_addsub_v12_0_19' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/hdl/c_addsub_v12_0_vh_rfs.vhd:7261' bound to instance 'U0' of component 'c_addsub_v12_0_19' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i3/synth/stcfcomplete_c_addsub_v12_0_i3.vhd:142]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_c_addsub_v12_0_i3' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i3/synth/stcfcomplete_c_addsub_v12_0_i3.vhd:69]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xladdsub__parameterized1' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xladdsub__parameterized2' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-3491] module 'stcfcomplete_c_addsub_v12_0_i4' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i4/synth/stcfcomplete_c_addsub_v12_0_i4.vhd:59' bound to instance 'core_instance4' of component 'stcfcomplete_c_addsub_v12_0_i4' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1525]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_c_addsub_v12_0_i4' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i4/synth/stcfcomplete_c_addsub_v12_0_i4.vhd:69]
+	Parameter C_VERBOSITY bound to: 0 - type: integer 
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_IMPLEMENTATION bound to: 0 - type: integer 
+	Parameter C_A_WIDTH bound to: 9 - type: integer 
+	Parameter C_B_WIDTH bound to: 9 - type: integer 
+	Parameter C_OUT_WIDTH bound to: 9 - type: integer 
+	Parameter C_CE_OVERRIDES_SCLR bound to: 0 - type: integer 
+	Parameter C_A_TYPE bound to: 0 - type: integer 
+	Parameter C_B_TYPE bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 1 - type: integer 
+	Parameter C_ADD_MODE bound to: 1 - type: integer 
+	Parameter C_B_CONSTANT bound to: 0 - type: integer 
+	Parameter C_B_VALUE bound to: 000000000 - type: string 
+	Parameter C_AINIT_VAL bound to: 0 - type: string 
+	Parameter C_SINIT_VAL bound to: 0 - type: string 
+	Parameter C_CE_OVERRIDES_BYPASS bound to: 1 - type: integer 
+	Parameter C_BYPASS_LOW bound to: 0 - type: integer 
+	Parameter C_SCLR_OVERRIDES_SSET bound to: 1 - type: integer 
+	Parameter C_HAS_C_IN bound to: 0 - type: integer 
+	Parameter C_HAS_C_OUT bound to: 0 - type: integer 
+	Parameter C_BORROW_LOW bound to: 1 - type: integer 
+	Parameter C_HAS_CE bound to: 1 - type: integer 
+	Parameter C_HAS_BYPASS bound to: 0 - type: integer 
+	Parameter C_HAS_SCLR bound to: 0 - type: integer 
+	Parameter C_HAS_SSET bound to: 0 - type: integer 
+	Parameter C_HAS_SINIT bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'c_addsub_v12_0_19' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_counter_binary_v12_0_i0/hdl/c_addsub_v12_0_vh_rfs.vhd:7261' bound to instance 'U0' of component 'c_addsub_v12_0_19' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i4/synth/stcfcomplete_c_addsub_v12_0_i4.vhd:142]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_c_addsub_v12_0_i4' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/stcfcomplete_c_addsub_v12_0_i4/synth/stcfcomplete_c_addsub_v12_0_i4.vhd:69]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xladdsub__parameterized2' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1366]
+INFO: [Synth 8-638] synthesizing module 'sysgen_logical_10bc5cf879' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:817]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_logical_10bc5cf879' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:817]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlregister__parameterized2' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+	Parameter width bound to: 12 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 12'b000000000000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'synth_reg_inst' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:345]
+INFO: [Synth 8-638] synthesizing module 'synth_reg_w_init__parameterized7' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 12 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 12'b000000000000 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'single_reg_w_init__parameterized7' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'single_reg_w_init__parameterized7' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'synth_reg_w_init__parameterized7' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlregister__parameterized2' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_cb88c0b360' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:863]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_cb88c0b360' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:863]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_56ef34649c' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:882]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_56ef34649c' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:882]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlregister__parameterized3' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+	Parameter width bound to: 24 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 24'b000000000000000000000000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'synth_reg_inst' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:345]
+INFO: [Synth 8-638] synthesizing module 'synth_reg_w_init__parameterized9' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 24 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 24'b000000000000000000000000 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'single_reg_w_init__parameterized9' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'single_reg_w_init__parameterized9' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'synth_reg_w_init__parameterized9' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlregister__parameterized3' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'sysgen_relational_82bd284b3f' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:903]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_relational_82bd284b3f' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:903]
+INFO: [Synth 8-638] synthesizing module 'sysgen_logical_6b669c0fca' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:973]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_logical_6b669c0fca' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:973]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_1b441023e9' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1019]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_1b441023e9' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1019]
+INFO: [Synth 8-638] synthesizing module 'sysgen_accum_d91c09278f' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1041]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_accum_d91c09278f' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1041]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlslice__parameterized4' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlslice__parameterized4' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlslice__parameterized5' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlslice__parameterized5' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:96]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_67883dd7db' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1101]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_67883dd7db' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1101]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_14b8b4cad0' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1120]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_14b8b4cad0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1120]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlregister__parameterized4' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+	Parameter width bound to: 16 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 16'b0000000000000000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'synth_reg_inst' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:345]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlregister__parameterized4' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'stcfcomplete_xlregister__parameterized5' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+	Parameter width bound to: 8 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 8'b00000000 
+	Parameter latency bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'synth_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:31' bound to instance 'synth_reg_inst' of component 'synth_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:345]
+INFO: [Synth 8-638] synthesizing module 'synth_reg_w_init__parameterized11' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+	Parameter width bound to: 8 - type: integer 
+	Parameter init_index bound to: 2 - type: integer 
+	Parameter init_value bound to: 8'b00000000 
+INFO: [Synth 8-3491] module 'single_reg_w_init' declared at 'c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:22' bound to instance 'reg_comp' of component 'single_reg_w_init' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:79]
+INFO: [Synth 8-638] synthesizing module 'single_reg_w_init__parameterized11' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-113] binding component instance 'fdre_comp' to cell 'FDRE' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:86]
+INFO: [Synth 8-256] done synthesizing module 'single_reg_w_init__parameterized11' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/single_reg_w_init.vhd:37]
+INFO: [Synth 8-256] done synthesizing module 'synth_reg_w_init__parameterized11' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/synth_reg_w_init.vhd:47]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_xlregister__parameterized5' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:319]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_486cfda5f1' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1139]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_486cfda5f1' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1139]
+INFO: [Synth 8-638] synthesizing module 'sysgen_constant_4b5a5e4120' [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1158]
+INFO: [Synth 8-256] done synthesizing module 'sysgen_constant_4b5a5e4120' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete_entity_declarations.vhd:1158]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete_struct' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete.vhd:16]
+INFO: [Synth 8-256] done synthesizing module 'stcfcomplete' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/stcfcomplete.vhd:784]
+INFO: [Synth 8-256] done synthesizing module 'evk_bd_evk_1_0' (0#1) [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/synth/evk_bd_evk_1_0.vhd:69]
+WARNING: [Synth 8-6014] Unused sequential element clk_num_reg was removed.  [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ipshared/435d/hdl/xlclockdriver_rd.vhd:212]
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_4b5a5e4120 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_4b5a5e4120 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_4b5a5e4120 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_486cfda5f1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_486cfda5f1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_486cfda5f1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_14b8b4cad0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_14b8b4cad0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_14b8b4cad0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_67883dd7db is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_67883dd7db is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_67883dd7db is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_accum_d91c09278f is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_1b441023e9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_1b441023e9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_1b441023e9 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_logical_6b669c0fca is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_relational_82bd284b3f is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_56ef34649c is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_56ef34649c is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_56ef34649c is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_cb88c0b360 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_cb88c0b360 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_cb88c0b360 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_logical_10bc5cf879 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AINIT in module c_reg_fd_v12_0_10_viv__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLR in module c_reg_fd_v12_0_10_viv__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ASET in module c_reg_fd_v12_0_10_viv__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SINIT in module c_reg_fd_v12_0_10_viv__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SCLR in module c_reg_fd_v12_0_10_viv__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SSET in module c_reg_fd_v12_0_10_viv__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port add in module c_addsub_v12_0_19_lut6_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in in module c_addsub_v12_0_19_lut6_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bypass in module c_addsub_v12_0_19_lut6_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sclr in module c_addsub_v12_0_19_lut6_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sset in module c_addsub_v12_0_19_lut6_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sinit in module c_addsub_v12_0_19_lut6_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in in module c_addsub_v12_0_19_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b_in in module c_addsub_v12_0_19_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a_signed in module c_addsub_v12_0_19_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b_signed in module c_addsub_v12_0_19_legacy__parameterized7 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port C_IN in module c_addsub_v12_0_19_viv__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in[0] in module stcfcomplete_xladdsub__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module stcfcomplete_xladdsub__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst[0] in module stcfcomplete_xladdsub__parameterized2 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AINIT in module c_reg_fd_v12_0_10_viv__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLR in module c_reg_fd_v12_0_10_viv__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ASET in module c_reg_fd_v12_0_10_viv__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SINIT in module c_reg_fd_v12_0_10_viv__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SCLR in module c_reg_fd_v12_0_10_viv__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SSET in module c_reg_fd_v12_0_10_viv__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port add in module c_addsub_v12_0_19_lut6_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in in module c_addsub_v12_0_19_lut6_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bypass in module c_addsub_v12_0_19_lut6_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sclr in module c_addsub_v12_0_19_lut6_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sset in module c_addsub_v12_0_19_lut6_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sinit in module c_addsub_v12_0_19_lut6_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in in module c_addsub_v12_0_19_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b_in in module c_addsub_v12_0_19_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port a_signed in module c_addsub_v12_0_19_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port b_signed in module c_addsub_v12_0_19_legacy__parameterized5 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port C_IN in module c_addsub_v12_0_19_viv__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in[0] in module stcfcomplete_xladdsub__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module stcfcomplete_xladdsub__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port rst[0] in module stcfcomplete_xladdsub__parameterized1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_be3e6b6598 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_be3e6b6598 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_be3e6b6598 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_22dc2a4352 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_22dc2a4352 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_22dc2a4352 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clk in module sysgen_constant_31cd359ce6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ce in module sysgen_constant_31cd359ce6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_constant_31cd359ce6 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port clr in module sysgen_logical_7bdada8b87 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[11] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[10] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[9] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[8] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[7] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[6] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[5] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[4] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[3] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[2] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[1] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port x[0] in module stcfcomplete_xlslice__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port AINIT in module c_reg_fd_v12_0_10_viv__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLR in module c_reg_fd_v12_0_10_viv__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ASET in module c_reg_fd_v12_0_10_viv__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SINIT in module c_reg_fd_v12_0_10_viv__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SCLR in module c_reg_fd_v12_0_10_viv__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SSET in module c_reg_fd_v12_0_10_viv__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port add in module c_addsub_v12_0_19_lut6_legacy__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in in module c_addsub_v12_0_19_lut6_legacy__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port bypass in module c_addsub_v12_0_19_lut6_legacy__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sclr in module c_addsub_v12_0_19_lut6_legacy__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sset in module c_addsub_v12_0_19_lut6_legacy__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port sinit in module c_addsub_v12_0_19_lut6_legacy__parameterized3 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port c_in in module c_addsub_v12_0_19_legacy__parameterized3 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 1349.055 ; gain = 713.121
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1349.055 ; gain = 713.121
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1349.055 ; gain = 713.121
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1349.055 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 144 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/constrs/stcfcomplete.xdc] for cell 'U0'
+Finished Parsing XDC File [c:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.gen/sources_1/bd/evk_bd/ip/evk_bd_evk_1_0/constrs/stcfcomplete.xdc] for cell 'U0'
+Parsing XDC File [C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1369.262 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1369.496 ; gain = 0.234
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1369.496 ; gain = 733.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1369.496 ; gain = 733.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for U0. (constraint file  C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1/dont_touch.xdc, line 33).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/addressable_shift_register1_y/\comp1.core_instance1 . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/addressable_shift_register_x/\comp0.core_instance0 . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/counter/\comp0.core_instance0 . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/counter1/\comp0.core_instance0 . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/suby/\comp4.core_instance4 . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/subx/\comp3.core_instance3 . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/distance/\comp2.core_instance2 . (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for U0/stcfcomplete_struct/addsub/\comp0.core_instance0 . (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1369.496 ; gain = 733.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1369.496 ; gain = 733.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3332] Sequential element (stcfcomplete_default_clock_driver/clockdriver/clr_reg/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp) is unused and will be removed from module stcfcomplete.
+WARNING: [Synth 8-3332] Sequential element (stcfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[8].bit_is_0.fdre_comp) is unused and will be removed from module stcfcomplete.
+WARNING: [Synth 8-3332] Sequential element (stcfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[9].bit_is_0.fdre_comp) is unused and will be removed from module stcfcomplete.
+WARNING: [Synth 8-3332] Sequential element (stcfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[10].bit_is_0.fdre_comp) is unused and will be removed from module stcfcomplete.
+WARNING: [Synth 8-3332] Sequential element (stcfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[11].bit_is_0.fdre_comp) is unused and will be removed from module stcfcomplete.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1369.496 ; gain = 733.562
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1423.766 ; gain = 787.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1424.285 ; gain = 788.352
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1452.906 ; gain = 816.973
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    16|
+|2     |LUT1   |     3|
+|3     |LUT2   |   113|
+|4     |LUT3   |    21|
+|5     |LUT4   |    24|
+|6     |MUXCY  |    69|
+|7     |SRL16E |    24|
+|8     |XORCY  |    75|
+|9     |FDRE   |   292|
+|10    |FDSE   |     1|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 49 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:24 . Memory (MB): peak = 1649.914 ; gain = 993.539
+Synthesis Optimization Complete : Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1649.914 ; gain = 1013.980
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1649.914 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 160 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1662.668 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 22 instances were transformed.
+  (MUXCY,XORCY) => CARRY4: 22 instances
+
+Synth Design complete | Checksum: 196b7270
+INFO: [Common 17-83] Releasing license: Synthesis
+274 Infos, 109 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:27 ; elapsed = 00:00:30 . Memory (MB): peak = 1662.668 ; gain = 1257.371
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1662.668 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1/evk_bd_evk_1_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP evk_bd_evk_1_0, cache-ID = 3aa921c6e9f6b15c
+INFO: [Coretcl 2-1174] Renamed 133 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1662.668 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/3058114/Documents/modulecomposerexample/bafdesign/stcfwithTime/newrun/ip/StcFComplete/src/ip_catalog/stcfcomplete.runs/evk_bd_evk_1_0_synth_1/evk_bd_evk_1_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file evk_bd_evk_1_0_utilization_synth.rpt -pb evk_bd_evk_1_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Nov 28 14:44:35 2025...

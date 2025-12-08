@@ -1,0 +1,480 @@
+# Vivado resource utilization data is represented in anytable format
+# The data will be consumed by Resource Utilization flow in SysGen.
+
+{
+   'Design_Information' => [
+     { 
+        'PART' => 'xc7z020clg400-1',
+        'Vivado_Stage' => 'Post Implementation',
+        'Top_Module' => 'fwfcomplete',
+        'HDL_Language' => 'vhdl',
+        'Netlist_Crossprobe_File' => 'fwfcomplete.vhd.at',
+     },
+   ],
+   'Device_Resources' => [
+     { 
+        'BRAMs' => '140',
+        'DSPs' => '220',
+        'Registers' => '106400',
+        'LUTs' => '53200',
+     },
+   ],
+   'Resource_Utilization_Data' => [
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_217',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.accumvect8',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8',
+          'Primitives' => [ 
+               {
+                    'LUT2' => 8,
+                    'FDRE' => 16,
+                    'CARRY4' => 4,
+                    'Total_LUTs' => 8,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_444',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.addressable_shift_register1_y',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/addressable_shift_register1_y',
+          'Primitives' => [ 
+               {
+                    'SRL16E' => 8,
+                    'Total_LUTs' => 8,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_467',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.addressable_shift_register_x',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/addressable_shift_register_x',
+          'Primitives' => [ 
+               {
+                    'SRL16E' => 16,
+                    'Total_LUTs' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_76',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.addsub',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/addsub',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 25,
+                    'CARRY4' => 7,
+                    'LUT2' => 36,
+                    'Total_Registers' => 25,
+                    'Total_LUTs' => 36,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_669',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.compare',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/compare',
+          'Primitives' => [ 
+               {
+                    'LUT4' => 18,
+                    'FDRE' => 1,
+                    'CARRY4' => 3,
+                    'Total_LUTs' => 18,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_425',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.counter',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/counter',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 3,
+                    'LUT1' => 1,
+                    'CARRY4' => 1,
+                    'Total_Registers' => 3,
+                    'Total_LUTs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_638',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.distance',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/distance',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 18,
+                    'CARRY4' => 5,
+                    'LUT2' => 18,
+                    'Total_Registers' => 18,
+                    'Total_LUTs' => 18,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_227',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.\event ',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/event',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 12,
+                    'Total_Registers' => 12,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_251',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.eventsent',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/eventsent',
+          'Primitives' => [ 
+               {
+                    'FDSE' => 1,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_563',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.mindistance',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/mindistance',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 18,
+                    'Total_Registers' => 18,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_553',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.mux',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/mux',
+          'Primitives' => [ 
+               {
+                    'LUT3' => 8,
+                    'FDRE' => 16,
+                    'Total_LUTs' => 8,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_490',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.mux1',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1',
+          'Primitives' => [ 
+               {
+                    'LUT3' => 12,
+                    'FDRE' => 16,
+                    'Total_LUTs' => 12,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_261',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.numevents',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 18,
+                    'LUT3' => 1,
+                    'LUT2' => 10,
+                    'Total_Registers' => 18,
+                    'Total_LUTs' => 11,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_116',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.register1',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/register1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 1,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_129',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.relationa_vect1',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/relationa_vect1',
+          'Primitives' => [ 
+               {
+                    'LUT2' => 6,
+                    'FDRE' => 1,
+                    'CARRY4' => 3,
+                    'Total_LUTs' => 6,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_139',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.relationa_vect8',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/relationa_vect8',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 1,
+                    'LUT4' => 1,
+                    'Total_Registers' => 1,
+                    'Total_LUTs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_148',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.relational',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/relational',
+          'Primitives' => [ 
+               {
+                    'LUT2' => 1,
+                    'FDRE' => 1,
+                    'LUT4' => 1,
+                    'Total_LUTs' => 2,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_544',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.relational1',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 1,
+                    'LUT4' => 1,
+                    'Total_Registers' => 1,
+                    'Total_LUTs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_157',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.relationalvect1',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1',
+          'Primitives' => [ 
+               {
+                    'LUT2' => 1,
+                    'FDRE' => 1,
+                    'LUT4' => 1,
+                    'Total_LUTs' => 2,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_166',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.relationalvect12',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 1,
+                    'LUT4' => 1,
+                    'Total_Registers' => 1,
+                    'Total_LUTs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_175',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.relationalvect2',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect2',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 1,
+                    'LUT4' => 1,
+                    'Total_Registers' => 1,
+                    'Total_LUTs' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_576',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.subx',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/subx',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 17,
+                    'CARRY4' => 5,
+                    'LUT2' => 16,
+                    'Total_Registers' => 17,
+                    'Total_LUTs' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_607',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.suby',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/suby',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 9,
+                    'CARRY4' => 3,
+                    'LUT2' => 8,
+                    'Total_Registers' => 9,
+                    'Total_LUTs' => 8,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_350',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.time_low',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/time_low',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 12,
+                    'Total_Registers' => 12,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_363',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.timechange',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/timechange',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 1,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_288',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.timehigh',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/timehigh',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 12,
+                    'Total_Registers' => 12,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_315',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.timenow',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/timenow',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 24,
+                    'Total_Registers' => 24,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_328',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.timeprev',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/timeprev',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 24,
+                    'Total_Registers' => 24,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_341',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.timewindow',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/timewindow',
+          'Primitives' => [ 
+               {
+                    'LUT2' => 12,
+                    'LUT1' => 1,
+                    'FDRE' => 1,
+                    'CARRY4' => 6,
+                    'Total_LUTs' => 13,
+                    'Total_Registers' => 1,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_379',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.vec12',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12',
+          'Primitives' => [ 
+               {
+                    'LUT2' => 12,
+                    'FDRE' => 12,
+                    'CARRY4' => 3,
+                    'Total_LUTs' => 12,
+                    'Total_Registers' => 12,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_518',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.x_value',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/x_value',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 16,
+                    'Total_Registers' => 16,
+               },
+          ], 
+     },
+     {
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_531',
+          'Hier_Name' => 'evk_bd_wrapper.evk_bd_i.evk_1.U0.fwfcomplete_struct.y_value',
+          'Cell_Name' => 'evk_bd_i/evk_1/U0/fwfcomplete_struct/y_value',
+          'Primitives' => [ 
+               {
+                    'FDRE' => 8,
+                    'Total_Registers' => 8,
+               },
+          ], 
+     },
+     { 
+          'File_Name' => 'fwfcomplete.vhd',
+          'Line_Num' => 'Line_000',
+          'Hier_Name' => 'fwfcomplete',
+          'Cell_Name' => 'fwfcomplete',
+          'Primitives' => [ 
+               { 
+                    'LUT2' => 128,
+                    'FDRE' => 287,
+                    'CARRY4' => 40,
+                    'SRL16E' => 24,
+                    'LUT4' => 24,
+                    'LUT1' => 2,
+                    'FDSE' => 1,
+                    'LUT3' => 21,
+                    'Total_LUTs' => 199,
+                    'Total_Registers' => 288,
+               },
+          ],
+     },
+   ],
+} 

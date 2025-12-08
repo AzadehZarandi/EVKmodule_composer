@@ -1,0 +1,24 @@
+# Vivado resource utilization data is represented in anytable format
+# The data will be consumed by Resource Utilization flow in SysGen.
+
+{
+   'Design_Information' => [
+     { 
+        'PART' => 'xc7z020clg400-1',
+        'Vivado_Stage' => 'Post Implementation',
+        'Top_Module' => 'evk12',
+        'HDL_Language' => 'vhdl',
+        'Netlist_Crossprobe_File' => 'evk12.vhd.at',
+     },
+   ],
+   'Device_Resources' => [
+     { 
+        'BRAMs' => '140',
+        'DSPs' => '220',
+        'Registers' => '106400',
+        'LUTs' => '53200',
+     },
+   ],
+   'Resource_Utilization_Data' => [
+   ],
+} 

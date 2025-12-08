@@ -1,0 +1,2500 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Thu Nov 27 10:51:44 2025
+| Host         : ecs166721 running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -report_unconstrained -file evk_bd_wrapper_timing_summary_routed.rpt -pb evk_bd_wrapper_timing_summary_routed.pb -rpx evk_bd_wrapper_timing_summary_routed.rpx -warn_on_violation
+| Design       : evk_bd_wrapper
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity  Description                    Violations  
+---------  --------  -----------------------------  ----------  
+TIMING-18  Warning   Missing input or output delay  36          
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (17)
+6. checking no_output_delay (19)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (17)
+-------------------------------
+ There are 17 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (19)
+--------------------------------
+ There are 19 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      5.607        0.000                      0                  473        0.098        0.000                      0                  473        4.020        0.000                       0                   312  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)       Period(ns)      Frequency(MHz)
+-----  ------------       ----------      --------------
+clk    {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+clk                 5.607        0.000                      0                  473        0.098        0.000                      0                  473        4.020        0.000                       0                   312  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)        clk                         
+(none)                      clk           
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  clk
+  To Clock:  clk
+
+Setup :            0  Failing Endpoints,  Worst Slack        5.607ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.098ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.020ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             5.607ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.371ns  (logic 1.573ns (35.983%)  route 2.798ns (64.017%))
+  Logic Levels:           5  (CARRY4=3 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     4.998 r  <hidden>
+                         net (fo=1, routed)           0.009     5.007    <hidden>
+    SLICE_X31Y75         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     5.121 r  <hidden>
+                         net (fo=1, routed)           0.000     5.121    <hidden>
+    SLICE_X31Y76         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223     5.344 r  <hidden>
+                         net (fo=1, routed)           0.000     5.344    <hidden>
+    SLICE_X31Y76         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y76         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y76         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -5.344    
+  -------------------------------------------------------------------
+                         slack                                  5.607    
+
+Slack (MET) :             5.610ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.368ns  (logic 1.570ns (35.939%)  route 2.798ns (64.061%))
+  Logic Levels:           4  (CARRY4=2 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     4.998 r  <hidden>
+                         net (fo=1, routed)           0.009     5.007    <hidden>
+    SLICE_X31Y75         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334     5.341 r  <hidden>
+                         net (fo=1, routed)           0.000     5.341    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y75         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -5.341    
+  -------------------------------------------------------------------
+                         slack                                  5.610    
+
+Slack (MET) :             5.631ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.347ns  (logic 1.549ns (35.630%)  route 2.798ns (64.370%))
+  Logic Levels:           4  (CARRY4=2 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     4.998 r  <hidden>
+                         net (fo=1, routed)           0.009     5.007    <hidden>
+    SLICE_X31Y75         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313     5.320 r  <hidden>
+                         net (fo=1, routed)           0.000     5.320    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y75         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -5.320    
+  -------------------------------------------------------------------
+                         slack                                  5.631    
+
+Slack (MET) :             5.705ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.273ns  (logic 1.475ns (34.515%)  route 2.798ns (65.485%))
+  Logic Levels:           4  (CARRY4=2 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     4.998 r  <hidden>
+                         net (fo=1, routed)           0.009     5.007    <hidden>
+    SLICE_X31Y75         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.239     5.246 r  <hidden>
+                         net (fo=1, routed)           0.000     5.246    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y75         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -5.246    
+  -------------------------------------------------------------------
+                         slack                                  5.705    
+
+Slack (MET) :             5.721ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.257ns  (logic 1.459ns (34.269%)  route 2.798ns (65.731%))
+  Logic Levels:           4  (CARRY4=2 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     4.998 r  <hidden>
+                         net (fo=1, routed)           0.009     5.007    <hidden>
+    SLICE_X31Y75         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223     5.230 r  <hidden>
+                         net (fo=1, routed)           0.000     5.230    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y75         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y75         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -5.230    
+  -------------------------------------------------------------------
+                         slack                                  5.721    
+
+Slack (MET) :             5.879ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.099ns  (logic 1.310ns (31.955%)  route 2.789ns (68.045%))
+  Logic Levels:           3  (CARRY4=1 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_O[3])
+                                                      0.606     5.072 r  <hidden>
+                         net (fo=1, routed)           0.000     5.072    <hidden>
+    SLICE_X31Y74         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y74         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y74         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -5.072    
+  -------------------------------------------------------------------
+                         slack                                  5.879    
+
+Slack (MET) :             5.938ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        4.040ns  (logic 1.251ns (30.962%)  route 2.789ns (69.038%))
+  Logic Levels:           3  (CARRY4=1 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_O[2])
+                                                      0.547     5.013 r  <hidden>
+                         net (fo=1, routed)           0.000     5.013    <hidden>
+    SLICE_X31Y74         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y74         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y74         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -5.013    
+  -------------------------------------------------------------------
+                         slack                                  5.938    
+
+Slack (MET) :             6.061ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.917ns  (logic 1.128ns (28.794%)  route 2.789ns (71.206%))
+  Logic Levels:           3  (CARRY4=1 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          2.074     3.503    <hidden>
+    SLICE_X30Y74         SRL16E (Prop_srl16e_A1_Q)    0.124     3.627 r  <hidden>
+                         net (fo=2, routed)           0.715     4.342    <hidden>
+    SLICE_X31Y74         LUT2 (Prop_lut2_I1_O)        0.124     4.466 r  <hidden>
+                         net (fo=1, routed)           0.000     4.466    <hidden>
+    SLICE_X31Y74         CARRY4 (Prop_carry4_S[0]_O[1])
+                                                      0.424     4.890 r  <hidden>
+                         net (fo=1, routed)           0.000     4.890    <hidden>
+    SLICE_X31Y74         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X31Y74         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X31Y74         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -4.890    
+  -------------------------------------------------------------------
+                         slack                                  6.061    
+
+Slack (MET) :             6.178ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.800ns  (logic 1.573ns (41.394%)  route 2.227ns (58.606%))
+  Logic Levels:           5  (CARRY4=3 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          1.644     3.073    <hidden>
+    SLICE_X34Y68         SRL16E (Prop_srl16e_A0_Q)    0.124     3.197 r  <hidden>
+                         net (fo=1, routed)           0.583     3.780    <hidden>
+    SLICE_X33Y68         LUT2 (Prop_lut2_I0_O)        0.124     3.904 r  <hidden>
+                         net (fo=1, routed)           0.000     3.904    <hidden>
+    SLICE_X33Y68         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     4.436 r  <hidden>
+                         net (fo=1, routed)           0.000     4.436    <hidden>
+    SLICE_X33Y69         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     4.550 r  <hidden>
+                         net (fo=1, routed)           0.000     4.550    <hidden>
+    SLICE_X33Y70         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223     4.773 r  <hidden>
+                         net (fo=1, routed)           0.000     4.773    <hidden>
+    SLICE_X33Y70         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X33Y70         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X33Y70         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -4.773    
+  -------------------------------------------------------------------
+                         slack                                  6.178    
+
+Slack (MET) :             6.181ns  (required time - arrival time)
+  Source:                 <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (clk rise@10.000ns - clk rise@0.000ns)
+  Data Path Delay:        3.797ns  (logic 1.570ns (41.348%)  route 2.227ns (58.652%))
+  Logic Levels:           4  (CARRY4=2 LUT2=1 SRL16E=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    <hidden>
+    SLICE_X31Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y69         FDRE (Prop_fdre_C_Q)         0.456     1.429 r  <hidden>
+                         net (fo=25, routed)          1.644     3.073    <hidden>
+    SLICE_X34Y68         SRL16E (Prop_srl16e_A0_Q)    0.124     3.197 r  <hidden>
+                         net (fo=1, routed)           0.583     3.780    <hidden>
+    SLICE_X33Y68         LUT2 (Prop_lut2_I0_O)        0.124     3.904 r  <hidden>
+                         net (fo=1, routed)           0.000     3.904    <hidden>
+    SLICE_X33Y68         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532     4.436 r  <hidden>
+                         net (fo=1, routed)           0.000     4.436    <hidden>
+    SLICE_X33Y69         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334     4.770 r  <hidden>
+                         net (fo=1, routed)           0.000     4.770    <hidden>
+    SLICE_X33Y69         FDRE                                         r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)       10.000    10.000 r  
+                                                      0.000    10.000 r  clk (IN)
+                         net (fo=311, unset)          0.924    10.924    <hidden>
+    SLICE_X33Y69         FDRE                                         r  <hidden>
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X33Y69         FDRE (Setup_fdre_C_D)        0.062    10.951    <hidden>
+  -------------------------------------------------------------------
+                         required time                         10.951    
+                         arrival time                          -4.770    
+  -------------------------------------------------------------------
+                         slack                                  6.181    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.098ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/timehigh/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[5].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/timenow/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[17].bit_is_0.fdre_comp/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.195ns  (logic 0.141ns (72.269%)  route 0.054ns (27.731%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/timehigh/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X43Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/timehigh/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[5].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X43Y74         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/timehigh/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[5].bit_is_0.fdre_comp/Q
+                         net (fo=1, routed)           0.054     0.605    evk_bd_i/evk_1/U0/fwfcomplete_struct/timenow/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/i[17]
+    SLICE_X42Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/timenow/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[17].bit_is_0.fdre_comp/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/timenow/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X42Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/timenow/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[17].bit_is_0.fdre_comp/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X42Y74         FDRE (Hold_fdre_C_D)         0.076     0.508    evk_bd_i/evk_1/U0/fwfcomplete_struct/timenow/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[17].bit_is_0.fdre_comp
+  -------------------------------------------------------------------
+                         required time                         -0.508    
+                         arrival time                           0.605    
+  -------------------------------------------------------------------
+                         slack                                  0.098    
+
+Slack (MET) :             0.136ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell SRL16E clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.251ns  (logic 0.141ns (56.105%)  route 0.110ns (43.895%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/clk
+    SLICE_X29Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X29Y74         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]/Q
+                         net (fo=2, routed)           0.110     0.661    <hidden>
+    SLICE_X30Y73         SRL16E                                       r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    <hidden>
+    SLICE_X30Y73         SRL16E                                       r  <hidden>
+                         clock pessimism              0.000     0.432    
+    SLICE_X30Y73         SRL16E (Hold_srl16e_CLK_D)
+                                                      0.094     0.526    <hidden>
+  -------------------------------------------------------------------
+                         required time                         -0.526    
+                         arrival time                           0.661    
+  -------------------------------------------------------------------
+                         slack                                  0.136    
+
+Slack (MET) :             0.136ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][0]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            <hidden>
+                            (rising edge-triggered cell SRL16E clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.260ns  (logic 0.141ns (54.257%)  route 0.119ns (45.743%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/clk
+    SLICE_X31Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X31Y70         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][0]/Q
+                         net (fo=2, routed)           0.119     0.670    <hidden>
+    SLICE_X30Y71         SRL16E                                       r  <hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    <hidden>
+    SLICE_X30Y71         SRL16E                                       r  <hidden>
+                         clock pessimism              0.000     0.432    
+    SLICE_X30Y71         SRL16E (Hold_srl16e_CLK_D)
+                                                      0.102     0.534    <hidden>
+  -------------------------------------------------------------------
+                         required time                         -0.534    
+                         arrival time                           0.670    
+  -------------------------------------------------------------------
+                         slack                                  0.136    
+
+Slack (MET) :             0.141ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/op_mem_45_22_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.284ns  (logic 0.186ns (65.597%)  route 0.098ns (34.403%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X37Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y70         FDRE (Prop_fdre_C_Q)         0.141     0.551 f  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/Q
+                         net (fo=6, routed)           0.098     0.649    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/o[1]
+    SLICE_X36Y70         LUT4 (Prop_lut4_I1_O)        0.045     0.694 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/result_22_3_rel/O
+                         net (fo=1, routed)           0.000     0.694    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/result_22_3_rel_n_0
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/op_mem_45_22_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/clk
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/op_mem_45_22_reg[0]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X36Y70         FDRE (Hold_fdre_C_D)         0.121     0.553    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect12/op_mem_45_22_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -0.553    
+                         arrival time                           0.694    
+  -------------------------------------------------------------------
+                         slack                                  0.141    
+
+Slack (MET) :             0.143ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/op_mem_45_22_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.286ns  (logic 0.186ns (65.137%)  route 0.100ns (34.863%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X37Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y70         FDRE (Prop_fdre_C_Q)         0.141     0.551 f  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/Q
+                         net (fo=6, routed)           0.100     0.651    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/o[2]
+    SLICE_X36Y70         LUT4 (Prop_lut4_I0_O)        0.045     0.696 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/result_22_3_rel/O
+                         net (fo=1, routed)           0.000     0.696    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/result_22_3_rel_n_0
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/op_mem_45_22_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/clk
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/op_mem_45_22_reg[0]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X36Y70         FDRE (Hold_fdre_C_D)         0.121     0.553    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational1/op_mem_45_22_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -0.553    
+                         arrival time                           0.696    
+  -------------------------------------------------------------------
+                         slack                                  0.143    
+
+Slack (MET) :             0.143ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/op_mem_45_22_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.286ns  (logic 0.186ns (65.137%)  route 0.100ns (34.863%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X37Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y70         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/Q
+                         net (fo=6, routed)           0.100     0.651    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/o[1]
+    SLICE_X36Y70         LUT4 (Prop_lut4_I3_O)        0.045     0.696 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/result_22_3_rel/O
+                         net (fo=1, routed)           0.000     0.696    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/result_22_3_rel_n_0
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/op_mem_45_22_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/clk
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/op_mem_45_22_reg[0]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X36Y70         FDRE (Hold_fdre_C_D)         0.121     0.553    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationalvect1/op_mem_45_22_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -0.553    
+                         arrival time                           0.696    
+  -------------------------------------------------------------------
+                         slack                                  0.143    
+
+Slack (MET) :             0.146ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/op_mem_45_22_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.288ns  (logic 0.186ns (64.684%)  route 0.102ns (35.316%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X37Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X37Y70         FDRE (Prop_fdre_C_Q)         0.141     0.551 f  evk_bd_i/evk_1/U0/fwfcomplete_struct/event/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/Q
+                         net (fo=6, routed)           0.102     0.653    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/o[2]
+    SLICE_X36Y70         LUT4 (Prop_lut4_I0_O)        0.045     0.698 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/result_22_3_rel/O
+                         net (fo=1, routed)           0.000     0.698    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/result_22_3_rel_n_0
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/op_mem_45_22_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/clk
+    SLICE_X36Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/op_mem_45_22_reg[0]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X36Y70         FDRE (Hold_fdre_C_D)         0.120     0.552    evk_bd_i/evk_1/U0/fwfcomplete_struct/relational/op_mem_45_22_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -0.552    
+                         arrival time                           0.698    
+  -------------------------------------------------------------------
+                         slack                                  0.146    
+
+Slack (MET) :             0.149ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/relationa_vect1/op_mem_45_22_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.231ns  (logic 0.164ns (70.995%)  route 0.067ns (29.005%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/relationa_vect1/clk
+    SLICE_X36Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationa_vect1/op_mem_45_22_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y74         FDRE (Prop_fdre_C_Q)         0.164     0.574 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/relationa_vect1/op_mem_45_22_reg[0]/Q
+                         net (fo=2, routed)           0.067     0.641    evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/relationa_vect1_op_net
+    SLICE_X36Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X36Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X36Y74         FDRE (Hold_fdre_C_D)         0.060     0.492    evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp
+  -------------------------------------------------------------------
+                         required time                         -0.492    
+                         arrival time                           0.641    
+  -------------------------------------------------------------------
+                         slack                                  0.149    
+
+Slack (MET) :             0.150ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/pipe_16_22_reg[0][14]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.187ns  (logic 0.128ns (68.397%)  route 0.059ns (31.603%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/clk
+    SLICE_X28Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/pipe_16_22_reg[0][14]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X28Y74         FDRE (Prop_fdre_C_Q)         0.128     0.538 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/pipe_16_22_reg[0][14]/Q
+                         net (fo=1, routed)           0.059     0.597    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]
+    SLICE_X29Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/clk
+    SLICE_X29Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X29Y74         FDRE (Hold_fdre_C_D)         0.016     0.448    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][14]
+  -------------------------------------------------------------------
+                         required time                         -0.448    
+                         arrival time                           0.597    
+  -------------------------------------------------------------------
+                         slack                                  0.150    
+
+Slack (MET) :             0.151ns  (arrival time - required time)
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/pipe_16_22_reg[0][15]/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][15]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             clk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (clk rise@0.000ns - clk rise@0.000ns)
+  Data Path Delay:        0.192ns  (logic 0.128ns (66.728%)  route 0.064ns (33.272%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.022ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.410ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/clk
+    SLICE_X28Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/pipe_16_22_reg[0][15]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X28Y74         FDRE (Prop_fdre_C_Q)         0.128     0.538 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux/pipe_16_22_reg[0][15]/Q
+                         net (fo=1, routed)           0.064     0.602    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][15]
+    SLICE_X29Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/clk
+    SLICE_X29Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][15]/C
+                         clock pessimism              0.000     0.432    
+    SLICE_X29Y74         FDRE (Hold_fdre_C_D)         0.019     0.451    evk_bd_i/evk_1/U0/fwfcomplete_struct/mux1/pipe_16_22_reg[0][15]
+  -------------------------------------------------------------------
+                         required time                         -0.451    
+                         arrival time                           0.602    
+  -------------------------------------------------------------------
+                         slack                                  0.151    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         clk
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin     Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location      Pin
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y70  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y72  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[10]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y72  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[11]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y73  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y73  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[13]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y73  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[14]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y73  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[15]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y70  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[1]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y70  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[2]/C
+Min Period        n/a     FDRE/C      n/a            1.000         10.000      9.000      SLICE_X28Y70  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[3]/C
+Low Pulse Width   Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+Low Pulse Width   Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y69  <hidden>
+Low Pulse Width   Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y69  <hidden>
+High Pulse Width  Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y68  <hidden>
+High Pulse Width  Slow    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y69  <hidden>
+High Pulse Width  Fast    SRL16E/CLK  n/a            0.980         5.000       4.020      SLICE_X34Y69  <hidden>
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  clk
+  To Clock:  
+
+Max Delay            19 Endpoints
+Min Delay            19 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[16].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[16]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.491ns  (logic 0.518ns (34.742%)  route 0.973ns (65.258%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[16].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y74         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[16].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.464    vect[16]
+                                                                      r  vect[16] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[17].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[17]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.491ns  (logic 0.518ns (34.742%)  route 0.973ns (65.258%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[17].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y74         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[17].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.464    vect[17]
+                                                                      r  vect[17] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[4].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[4]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.491ns  (logic 0.518ns (34.742%)  route 0.973ns (65.258%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[4].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y72         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[4].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.464    vect[4]
+                                                                      r  vect[4] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[5].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[5]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.491ns  (logic 0.518ns (34.742%)  route 0.973ns (65.258%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[5].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y72         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[5].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.464    vect[5]
+                                                                      r  vect[5] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[6].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[6]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.491ns  (logic 0.518ns (34.742%)  route 0.973ns (65.258%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[6].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y72         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[6].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.464    vect[6]
+                                                                      r  vect[6] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[7].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[7]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.491ns  (logic 0.518ns (34.742%)  route 0.973ns (65.258%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[7].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y72         FDRE (Prop_fdre_C_Q)         0.518     1.491 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[7].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.464    vect[7]
+                                                                      r  vect[7] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gateway_out[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.451ns  (logic 0.478ns (32.943%)  route 0.973ns (67.057%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X36Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y74         FDRE (Prop_fdre_C_Q)         0.478     1.451 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/Q
+                         net (fo=0)                   0.973     2.424    gateway_out[0]
+                                                                      r  gateway_out[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[14]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.451ns  (logic 0.478ns (32.943%)  route 0.973ns (67.057%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y73         FDRE (Prop_fdre_C_Q)         0.478     1.451 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.424    vect[14]
+                                                                      r  vect[14] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[15].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[15]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.451ns  (logic 0.478ns (32.943%)  route 0.973ns (67.057%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[15].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y73         FDRE (Prop_fdre_C_Q)         0.478     1.451 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[15].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.424    vect[15]
+                                                                      r  vect[15] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[8].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[8]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        1.451ns  (logic 0.478ns (32.943%)  route 0.973ns (67.057%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[8].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y73         FDRE (Prop_fdre_C_Q)         0.478     1.451 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[8].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.973     2.424    vect[8]
+                                                                      r  vect[8] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X35Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y72         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/Q
+                         net (fo=1, unset)            0.410     0.961    vect[0]
+                                                                      r  vect[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[10].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[10]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X35Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[10].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y73         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[10].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.410     0.961    vect[10]
+                                                                      r  vect[10] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[11].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[11]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X35Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[11].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y73         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[11].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.410     0.961    vect[11]
+                                                                      r  vect[11] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[12].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[12]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X35Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[12].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y73         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[12].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.410     0.961    vect[12]
+                                                                      r  vect[12] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[13]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X35Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y73         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[13].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.410     0.961    vect[13]
+                                                                      r  vect[13] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[1].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[1]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X35Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[1].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y72         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[1].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.410     0.961    vect[1]
+                                                                      r  vect[1] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[2].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[2]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X33Y71         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[2].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X33Y71         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[2].bit_is_0.fdre_comp/Q
+                         net (fo=1, unset)            0.410     0.961    vect[2]
+                                                                      r  vect[2] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[3].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[3]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.551ns  (logic 0.141ns (25.583%)  route 0.410ns (74.417%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X35Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[3].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X35Y72         FDRE (Prop_fdre_C_Q)         0.141     0.551 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[3].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.410     0.961    vect[3]
+                                                                      r  vect[3] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            gateway_out[0]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.558ns  (logic 0.148ns (26.517%)  route 0.410ns (73.483%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X36Y74         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X36Y74         FDRE (Prop_fdre_C_Q)         0.148     0.558 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/register1/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[0].bit_is_0.fdre_comp/Q
+                         net (fo=0)                   0.410     0.968    gateway_out[0]
+                                                                      r  gateway_out[0] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+Slack:                    inf
+  Source:                 evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            vect[14]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.558ns  (logic 0.148ns (26.517%)  route 0.410ns (73.483%))
+  Logic Levels:           0  
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/clk
+    SLICE_X34Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X34Y73         FDRE (Prop_fdre_C_Q)         0.148     0.558 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/numevents/synth_reg_inst/latency_gt_0.fd_array[1].reg_comp/fd_prim_array[14].bit_is_0.fdre_comp/Q
+                         net (fo=2, unset)            0.410     0.968    vect[14]
+                                                                      r  vect[14] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  clk
+
+Max Delay           140 Endpoints
+Min Delay           140 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 interface_axis_tdata[9]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[13]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.209ns  (logic 1.236ns (55.953%)  route 0.973ns (44.047%))
+  Logic Levels:           5  (CARRY4=4 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[9] (IN)
+                         net (fo=5, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tdata[1]
+    SLICE_X28Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4_n_0
+    SLICE_X28Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0_n_0
+    SLICE_X28Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0_n_0
+    SLICE_X28Y72         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.875 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.875    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0_n_0
+    SLICE_X28Y73         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334     2.209 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1/O[1]
+                         net (fo=1, routed)           0.000     2.209    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1_n_6
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[13]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[13]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[9]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[15]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.188ns  (logic 1.215ns (55.530%)  route 0.973ns (44.470%))
+  Logic Levels:           5  (CARRY4=4 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[9] (IN)
+                         net (fo=5, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tdata[1]
+    SLICE_X28Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4_n_0
+    SLICE_X28Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0_n_0
+    SLICE_X28Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0_n_0
+    SLICE_X28Y72         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.875 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.875    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0_n_0
+    SLICE_X28Y73         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313     2.188 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1/O[3]
+                         net (fo=1, routed)           0.000     2.188    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1_n_4
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[15]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[9]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[14]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.114ns  (logic 1.141ns (53.974%)  route 0.973ns (46.026%))
+  Logic Levels:           5  (CARRY4=4 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[9] (IN)
+                         net (fo=5, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tdata[1]
+    SLICE_X28Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4_n_0
+    SLICE_X28Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0_n_0
+    SLICE_X28Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0_n_0
+    SLICE_X28Y72         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.875 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.875    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0_n_0
+    SLICE_X28Y73         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.239     2.114 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1/O[2]
+                         net (fo=1, routed)           0.000     2.114    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1_n_5
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[14]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[14]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[9]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.098ns  (logic 1.125ns (53.622%)  route 0.973ns (46.377%))
+  Logic Levels:           5  (CARRY4=4 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[9] (IN)
+                         net (fo=5, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tdata[1]
+    SLICE_X28Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4_n_0
+    SLICE_X28Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0_n_0
+    SLICE_X28Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0_n_0
+    SLICE_X28Y72         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.875 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.875    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0_n_0
+    SLICE_X28Y73         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.223     2.098 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1/O[0]
+                         net (fo=1, routed)           0.000     2.098    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]_i_1_n_7
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[9]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.095ns  (logic 1.122ns (53.556%)  route 0.973ns (46.444%))
+  Logic Levels:           4  (CARRY4=3 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[9] (IN)
+                         net (fo=5, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tdata[1]
+    SLICE_X28Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4_n_0
+    SLICE_X28Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0_n_0
+    SLICE_X28Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0_n_0
+    SLICE_X28Y72         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334     2.095 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0/O[1]
+                         net (fo=1, routed)           0.000     2.095    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0_n_6
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[9]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[5]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[9]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.095ns  (logic 1.122ns (53.556%)  route 0.973ns (46.444%))
+  Logic Levels:           4  (CARRY4=3 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[5] (IN)
+                         net (fo=4, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/tdata[1]
+    SLICE_X29Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23[0]_i_4__0/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23[0]_i_4__0_n_0
+    SLICE_X29Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[0]_i_1_n_0
+    SLICE_X29Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[4]_i_1_n_0
+    SLICE_X29Y72         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334     2.095 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[8]_i_1/O[1]
+                         net (fo=1, routed)           0.000     2.095    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[8]_i_1_n_6
+    SLICE_X29Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[9]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/clk
+    SLICE_X29Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[9]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[9]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[11]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.074ns  (logic 1.101ns (53.086%)  route 0.973ns (46.914%))
+  Logic Levels:           4  (CARRY4=3 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[9] (IN)
+                         net (fo=5, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tdata[1]
+    SLICE_X28Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4_n_0
+    SLICE_X28Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0_n_0
+    SLICE_X28Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0_n_0
+    SLICE_X28Y72         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313     2.074 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0/O[3]
+                         net (fo=1, routed)           0.000     2.074    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0_n_4
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[11]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[5]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[11]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.074ns  (logic 1.101ns (53.086%)  route 0.973ns (46.914%))
+  Logic Levels:           4  (CARRY4=3 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[5] (IN)
+                         net (fo=4, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/tdata[1]
+    SLICE_X29Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23[0]_i_4__0/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23[0]_i_4__0_n_0
+    SLICE_X29Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[0]_i_1_n_0
+    SLICE_X29Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[4]_i_1_n_0
+    SLICE_X29Y72         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.313     2.074 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[8]_i_1/O[3]
+                         net (fo=1, routed)           0.000     2.074    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[8]_i_1_n_4
+    SLICE_X29Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[11]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/clk
+    SLICE_X29Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[11]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[9]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[10]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.000ns  (logic 1.027ns (51.350%)  route 0.973ns (48.650%))
+  Logic Levels:           4  (CARRY4=3 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[9] (IN)
+                         net (fo=5, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tdata[1]
+    SLICE_X28Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23[0]_i_4_n_0
+    SLICE_X28Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]_i_1__0_n_0
+    SLICE_X28Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[4]_i_1__0_n_0
+    SLICE_X28Y72         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.239     2.000 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0/O[2]
+                         net (fo=1, routed)           0.000     2.000    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[8]_i_1__0_n_5
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[10]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tdata[5]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[10]/D
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        2.000ns  (logic 1.027ns (51.350%)  route 0.973ns (48.650%))
+  Logic Levels:           4  (CARRY4=3 LUT2=1)
+  Clock Path Skew:        0.924ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tdata[5] (IN)
+                         net (fo=4, unset)            0.973     0.973    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/tdata[1]
+    SLICE_X29Y70         LUT2 (Prop_lut2_I0_O)        0.124     1.097 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23[0]_i_4__0/O
+                         net (fo=1, routed)           0.000     1.097    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23[0]_i_4__0_n_0
+    SLICE_X29Y70         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.550     1.647 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[0]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     1.647    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[0]_i_1_n_0
+    SLICE_X29Y71         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114     1.761 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[4]_i_1/CO[3]
+                         net (fo=1, routed)           0.000     1.761    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[4]_i_1_n_0
+    SLICE_X29Y72         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.239     2.000 r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[8]_i_1/O[2]
+                         net (fo=1, routed)           0.000     2.000    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[8]_i_1_n_5
+    SLICE_X29Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[10]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.924     0.924    evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/clk
+    SLICE_X29Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/vec12/accum_reg_39_23_reg[10]/C
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[0]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[10]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[10]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[10]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[11]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[11]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y72         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[11]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[12]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[13]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[13]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[13]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[14]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[14]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[14]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[15]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[15]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y73         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[15]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[1]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[1]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[1]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[2]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[2]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[2]/C
+
+Slack:                    inf
+  Source:                 interface_axis_tlast[0]
+                            (input port)
+  Destination:            evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[3]/R
+                            (rising edge-triggered cell FDRE clocked by clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.410ns  (logic 0.000ns (0.000%)  route 0.410ns (100.000%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.432ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    0.432ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                                                      0.000     0.000 r  interface_axis_tlast[0] (IN)
+                         net (fo=75, unset)           0.410     0.410    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/tlast[0]
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[3]/R
+  -------------------------------------------------------------------    -------------------
+
+                         (clock clk rise edge)        0.000     0.000 r  
+                                                      0.000     0.000 r  clk (IN)
+                         net (fo=311, unset)          0.432     0.432    evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/clk
+    SLICE_X28Y70         FDRE                                         r  evk_bd_i/evk_1/U0/fwfcomplete_struct/accumvect8/accum_reg_39_23_reg[3]/C
+
+
+
+
+

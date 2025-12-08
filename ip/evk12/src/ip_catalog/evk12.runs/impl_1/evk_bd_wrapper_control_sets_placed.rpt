@@ -1,0 +1,109 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date         : Fri Nov  7 11:10:37 2025
+| Host         : ecs166721 running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file evk_bd_wrapper_control_sets_placed.rpt
+| Design       : evk_bd_wrapper
+| Device       : xc7z020
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    31 |
+|    Minimum number of control sets                        |    31 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    96 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    31 |
+| >= 0 to < 4        |     2 |
+| >= 4 to < 6        |     7 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     5 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     2 |
+| >= 14 to < 16      |     2 |
+| >= 16              |    10 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              83 |           21 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              27 |           12 |
+| Yes          | No                    | No                     |             237 |           46 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              61 |           14 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------+----------------+--------------+
+|                 Clock Signal                 |                                                                           Enable Signal                                                                           |                                                                          Set/Reset Signal                                                                         | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------+----------------+--------------+
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.aw_channel_0/aw_cmd_fsm_0/FSM_sequential_state_reg[0]_1 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.aw_channel_0/aw_cmd_fsm_0/FSM_sequential_state_reg[0]_0 |                1 |              1 |         1.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.b_channel_0/bid_fifo_0/sel                              |                                                                                                                                                                   |                1 |              2 |         2.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 |                                                                                                                                                                   | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/aw.aw_pipe/aresetn_d_reg[1]_inv_0                   |                2 |              4 |         2.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 |                                                                                                                                                                   | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/aw.aw_pipe/aresetn_d_reg[0]_0                       |                1 |              4 |         4.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 |                                                                                                                                                                   | evk_bd_i/rst_processing_system_1_50M/U0/EXT_LPF/lpf_int                                                                                                           |                1 |              4 |         4.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/ar_cmd_fsm_0/m_axi_arready_2               | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/ar_cmd_fsm_0/FSM_sequential_state_reg[1]_0 |                1 |              4 |         4.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 |                                                                                                                                                                   | evk_bd_i/evk_1/inst/evk12_axi_lite_interface/inst/slv_reg_array1                                                                                                  |                3 |              5 |         1.67 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.r_channel_0/rd_data_fifo_0/cnt_read[4]_i_1__0_n_0       | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/areset_d1                                                  |                1 |              5 |         5.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.r_channel_0/transaction_fifo_0/cnt_read[4]_i_1_n_0      | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/areset_d1                                                  |                2 |              5 |         2.50 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/evk_1/inst/evk12_axi_lite_interface/inst/p_0_in[7]                                                                                                       |                                                                                                                                                                   |                1 |              6 |         6.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/rst_processing_system_1_50M/U0/SEQ/seq_cnt_en                                                                                                            | evk_bd_i/rst_processing_system_1_50M/U0/SEQ/SEQ_COUNTER/clear                                                                                                     |                2 |              6 |         3.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.b_channel_0/mhandshake_r                                | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.b_channel_0/bid_fifo_0/SR[0]                            |                2 |              8 |         4.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/evk_1/inst/evk12_axi_lite_interface/inst/p_0_in[31]                                                                                                      |                                                                                                                                                                   |                1 |              8 |         8.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/evk_1/inst/evk12_axi_lite_interface/inst/p_0_in[23]                                                                                                      |                                                                                                                                                                   |                1 |              8 |         8.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/evk_1/inst/evk12_axi_lite_interface/inst/p_0_in[15]                                                                                                      |                                                                                                                                                                   |                1 |              8 |         8.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/ar_cmd_fsm_0/m_axi_arready_2               |                                                                                                                                                                   |                3 |              9 |         3.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 |                                                                                                                                                                   | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/areset_d1                                                  |                5 |             10 |         2.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.aw_channel_0/aw_cmd_fsm_0/FSM_sequential_state_reg[0]_1 |                                                                                                                                                                   |                4 |             12 |         3.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.r_channel_0/r_push_r                                    |                                                                                                                                                                   |                4 |             13 |         3.25 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/b.b_pipe/p_1_in                                     |                                                                                                                                                                   |                2 |             14 |         7.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/b.b_pipe/s_ready_i_reg_0                            |                                                                                                                                                                   |                2 |             14 |         7.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.aw_channel_0/aw_cmd_fsm_0/m_axi_awready_0               |                                                                                                                                                                   |                3 |             16 |         5.33 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/ar.ar_pipe/s_ready_i_reg_0                          |                                                                                                                                                                   |                4 |             17 |         4.25 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/aw.aw_pipe/s_ready_i_reg_0                          |                                                                                                                                                                   |                3 |             17 |         5.67 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/WR.aw_channel_0/aw_cmd_fsm_0/E[0]                          |                                                                                                                                                                   |                3 |             17 |         5.67 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.ar_channel_0/ar_cmd_fsm_0/m_valid_i_reg[0]              |                                                                                                                                                                   |                4 |             17 |         4.25 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/RD.r_channel_0/rd_data_fifo_0/wr_en0                       |                                                                                                                                                                   |                9 |             32 |         3.56 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/evk_1/inst/evk12_axi_lite_interface/inst/slv_reg_rden__0                                                                                                 | evk_bd_i/evk_1/inst/evk12_axi_lite_interface/inst/slv_reg_array1                                                                                                  |                5 |             32 |         6.40 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/r.r_pipe/p_1_in                                     |                                                                                                                                                                   |                8 |             45 |         5.62 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 | evk_bd_i/processing_system_1_axi_periph/s00_couplers/auto_pc/inst/gen_axilite.gen_b2s_conv.axilite_b2s/SI_REG/r.r_pipe/s_ready_i_reg_0                            |                                                                                                                                                                   |                9 |             45 |         5.00 |
+|  evk_bd_i/processing_system_1/inst/FCLK_CLK0 |                                                                                                                                                                   |                                                                                                                                                                   |               22 |             84 |         3.82 |
++----------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------+----------------+--------------+
+
+

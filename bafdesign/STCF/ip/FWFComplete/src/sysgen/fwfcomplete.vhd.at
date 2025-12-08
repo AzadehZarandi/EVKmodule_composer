@@ -1,0 +1,272 @@
+{
+  'Line_105' => {
+    'CodeInstance' => 'fwfcomplete_struct/relational2',
+    'Instance' => 'relational2',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relational2'
+  },
+  'Line_114' => {
+    'CodeInstance' => 'fwfcomplete_struct/addsub',
+    'Instance' => 'addsub',
+    'SimulinkInstance' => 'Baf/FWFComplete/AddSub'
+  },
+  'Line_145' => {
+    'CodeInstance' => 'fwfcomplete_struct/bitbasher',
+    'Instance' => 'bitbasher',
+    'SimulinkInstance' => 'Baf/FWFComplete/BitBasher'
+  },
+  'Line_154' => {
+    'CodeInstance' => 'fwfcomplete_struct/register1',
+    'Instance' => 'register1',
+    'SimulinkInstance' => 'Baf/FWFComplete/Register1'
+  },
+  'Line_167' => {
+    'CodeInstance' => 'fwfcomplete_struct/relationa_vect1',
+    'Instance' => 'relationa_vect1',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relationa vect1'
+  },
+  'Line_177' => {
+    'CodeInstance' => 'fwfcomplete_struct/relationa_vect8',
+    'Instance' => 'relationa_vect8',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relationa vect8'
+  },
+  'Line_186' => {
+    'CodeInstance' => 'fwfcomplete_struct/relational',
+    'Instance' => 'relational',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relational'
+  },
+  'Line_195' => {
+    'CodeInstance' => 'fwfcomplete_struct/relationalvect1',
+    'Instance' => 'relationalvect1',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relationalvect1'
+  },
+  'Line_204' => {
+    'CodeInstance' => 'fwfcomplete_struct/relationalvect12',
+    'Instance' => 'relationalvect12',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relationalvect12'
+  },
+  'Line_213' => {
+    'CodeInstance' => 'fwfcomplete_struct/relationalvect2',
+    'Instance' => 'relationalvect2',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relationalvect2'
+  },
+  'Line_222' => {
+    'CodeInstance' => 'fwfcomplete_struct/slicetime',
+    'Instance' => 'slicetime',
+    'SimulinkInstance' => 'Baf/FWFComplete/SliceTime'
+  },
+  'Line_233' => {
+    'CodeInstance' => 'fwfcomplete_struct/slicevect8',
+    'Instance' => 'slicevect8',
+    'SimulinkInstance' => 'Baf/FWFComplete/SliceVECT8'
+  },
+  'Line_244' => {
+    'CodeInstance' => 'fwfcomplete_struct/slicevect12',
+    'Instance' => 'slicevect12',
+    'SimulinkInstance' => 'Baf/FWFComplete/Slicevect12'
+  },
+  'Line_255' => {
+    'CodeInstance' => 'fwfcomplete_struct/accumvect8',
+    'Instance' => 'accumvect8',
+    'SimulinkInstance' => 'Baf/FWFComplete/accumvect8'
+  },
+  'Line_265' => {
+    'CodeInstance' => 'fwfcomplete_struct/event',
+    'Instance' => 'event',
+    'SimulinkInstance' => 'Baf/FWFComplete/event'
+  },
+  'Line_278' => {
+    'CodeInstance' => 'fwfcomplete_struct/event_type',
+    'Instance' => 'event_type',
+    'SimulinkInstance' => 'Baf/FWFComplete/event type'
+  },
+  'Line_289' => {
+    'CodeInstance' => 'fwfcomplete_struct/eventsent',
+    'Instance' => 'eventsent',
+    'SimulinkInstance' => 'Baf/FWFComplete/eventsent'
+  },
+  'Line_299' => {
+    'CodeInstance' => 'fwfcomplete_struct/numevents',
+    'Instance' => 'numevents',
+    'SimulinkInstance' => 'Baf/FWFComplete/numevents'
+  },
+  'Line_312' => {
+    'CodeInstance' => 'fwfcomplete_struct/singlex',
+    'Instance' => 'singlex',
+    'SimulinkInstance' => 'Baf/FWFComplete/singleX'
+  },
+  'Line_319' => {
+    'CodeInstance' => 'fwfcomplete_struct/thereshold',
+    'Instance' => 'thereshold',
+    'SimulinkInstance' => 'Baf/FWFComplete/thereshold'
+  },
+  'Line_326' => {
+    'CodeInstance' => 'fwfcomplete_struct/timehigh',
+    'Instance' => 'timehigh',
+    'SimulinkInstance' => 'Baf/FWFComplete/timeHIGh'
+  },
+  'Line_339' => {
+    'CodeInstance' => 'fwfcomplete_struct/timehigh_x0',
+    'Instance' => 'timehigh_x0',
+    'SimulinkInstance' => 'Baf/FWFComplete/timeHigh'
+  },
+  'Line_346' => {
+    'CodeInstance' => 'fwfcomplete_struct/timelow',
+    'Instance' => 'timelow',
+    'SimulinkInstance' => 'Baf/FWFComplete/timeLOW'
+  },
+  'Line_353' => {
+    'CodeInstance' => 'fwfcomplete_struct/timenow',
+    'Instance' => 'timenow',
+    'SimulinkInstance' => 'Baf/FWFComplete/timeNow'
+  },
+  'Line_366' => {
+    'CodeInstance' => 'fwfcomplete_struct/timeprev',
+    'Instance' => 'timeprev',
+    'SimulinkInstance' => 'Baf/FWFComplete/timePrev'
+  },
+  'Line_379' => {
+    'CodeInstance' => 'fwfcomplete_struct/timewindow',
+    'Instance' => 'timewindow',
+    'SimulinkInstance' => 'Baf/FWFComplete/timeWindow'
+  },
+  'Line_388' => {
+    'CodeInstance' => 'fwfcomplete_struct/time_low',
+    'Instance' => 'time_low',
+    'SimulinkInstance' => 'Baf/FWFComplete/time_low'
+  },
+  'Line_401' => {
+    'CodeInstance' => 'fwfcomplete_struct/timechange',
+    'Instance' => 'timechange',
+    'SimulinkInstance' => 'Baf/FWFComplete/timechange'
+  },
+  'Line_410' => {
+    'CodeInstance' => 'fwfcomplete_struct/timethereshhold',
+    'Instance' => 'timethereshhold',
+    'SimulinkInstance' => 'Baf/FWFComplete/timethereshhold'
+  },
+  'Line_417' => {
+    'CodeInstance' => 'fwfcomplete_struct/vec12',
+    'Instance' => 'vec12',
+    'SimulinkInstance' => 'Baf/FWFComplete/vec12'
+  },
+  'Line_427' => {
+    'CodeInstance' => 'fwfcomplete_struct/vect_12',
+    'Instance' => 'vect_12',
+    'SimulinkInstance' => 'Baf/FWFComplete/vect-12'
+  },
+  'Line_438' => {
+    'CodeInstance' => 'fwfcomplete_struct/vect_8',
+    'Instance' => 'vect_8',
+    'SimulinkInstance' => 'Baf/FWFComplete/vect-8'
+  },
+  'Line_449' => {
+    'CodeInstance' => 'fwfcomplete_struct/vect12',
+    'Instance' => 'vect12',
+    'SimulinkInstance' => 'Baf/FWFComplete/vect12'
+  },
+  'Line_456' => {
+    'CodeInstance' => 'fwfcomplete_struct/vect8',
+    'Instance' => 'vect8',
+    'SimulinkInstance' => 'Baf/FWFComplete/vect8'
+  },
+  'Line_463' => {
+    'CodeInstance' => 'fwfcomplete_struct/counter',
+    'Instance' => 'counter',
+    'SimulinkInstance' => 'Baf/FWFComplete/Counter'
+  },
+  'Line_482' => {
+    'CodeInstance' => 'fwfcomplete_struct/addressable_shift_register1_y',
+    'Instance' => 'addressable_shift_register1_y',
+    'SimulinkInstance' => 'Baf/FWFComplete/Addressable Shift Register1 y'
+  },
+  'Line_505' => {
+    'CodeInstance' => 'fwfcomplete_struct/addressable_shift_register_x',
+    'Instance' => 'addressable_shift_register_x',
+    'SimulinkInstance' => 'Baf/FWFComplete/Addressable Shift Register X'
+  },
+  'Line_528' => {
+    'CodeInstance' => 'fwfcomplete_struct/mux1',
+    'Instance' => 'mux1',
+    'SimulinkInstance' => 'Baf/FWFComplete/Mux1'
+  },
+  'Line_538' => {
+    'CodeInstance' => 'fwfcomplete_struct/ywordtype',
+    'Instance' => 'ywordtype',
+    'SimulinkInstance' => 'Baf/FWFComplete/ywordtype'
+  },
+  'Line_545' => {
+    'CodeInstance' => 'fwfcomplete_struct/data_part',
+    'Instance' => 'data_part',
+    'SimulinkInstance' => 'Baf/FWFComplete/Data part'
+  },
+  'Line_556' => {
+    'CodeInstance' => 'fwfcomplete_struct/x_value',
+    'Instance' => 'x_value',
+    'SimulinkInstance' => 'Baf/FWFComplete/x-value'
+  },
+  'Line_569' => {
+    'CodeInstance' => 'fwfcomplete_struct/y_value',
+    'Instance' => 'y_value',
+    'SimulinkInstance' => 'Baf/FWFComplete/y-value'
+  },
+  'Line_582' => {
+    'CodeInstance' => 'fwfcomplete_struct/relational1',
+    'Instance' => 'relational1',
+    'SimulinkInstance' => 'Baf/FWFComplete/Relational1'
+  },
+  'Line_591' => {
+    'CodeInstance' => 'fwfcomplete_struct/mux',
+    'Instance' => 'mux',
+    'SimulinkInstance' => 'Baf/FWFComplete/Mux'
+  },
+  'Line_601' => {
+    'CodeInstance' => 'fwfcomplete_struct/mindistance',
+    'Instance' => 'mindistance',
+    'SimulinkInstance' => 'Baf/FWFComplete/mindistance'
+  },
+  'Line_614' => {
+    'CodeInstance' => 'fwfcomplete_struct/subx',
+    'Instance' => 'subx',
+    'SimulinkInstance' => 'Baf/FWFComplete/subx'
+  },
+  'Line_648' => {
+    'CodeInstance' => 'fwfcomplete_struct/suby',
+    'Instance' => 'suby',
+    'SimulinkInstance' => 'Baf/FWFComplete/suby'
+  },
+  'Line_682' => {
+    'CodeInstance' => 'fwfcomplete_struct/distance',
+    'Instance' => 'distance',
+    'SimulinkInstance' => 'Baf/FWFComplete/distance'
+  },
+  'Line_713' => {
+    'CodeInstance' => 'fwfcomplete_struct/compare',
+    'Instance' => 'compare',
+    'SimulinkInstance' => 'Baf/FWFComplete/compare'
+  },
+  'Line_739' => {
+    'CodeInstance' => 'fwfcomplete_default_clock_driver/clockdriver',
+    'Instance' => 'clockdriver',
+    'SimulinkInstance' => ''
+  },
+  'Line_772' => {
+    'CodeInstance' => 'fwfcomplete_default_clock_driver',
+    'Instance' => 'fwfcomplete_default_clock_driver',
+    'SimulinkInstance' => ''
+  },
+  'Line_780' => {
+    'CodeInstance' => 'fwfcomplete_struct',
+    'Instance' => 'fwfcomplete_struct',
+    'SimulinkInstance' => 'FWFComplete'
+  },
+  'Line_79' => {
+    'CodeInstance' => 'fwfcomplete_struct/ywordtype1',
+    'Instance' => 'ywordtype1',
+    'SimulinkInstance' => 'Baf/FWFComplete/ywordtype1'
+  },
+  'Line_86' => {
+    'CodeInstance' => 'fwfcomplete_struct/counter1',
+    'Instance' => 'counter1',
+    'SimulinkInstance' => 'Baf/FWFComplete/Counter1'
+  }
+}
